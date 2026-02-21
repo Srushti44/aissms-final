@@ -1,0 +1,16 @@
+flask
+flask-cors
+gunicorn
+python-dotenv
+numpy
+pandas
+scikit-learn
+tensorflow
+keras
+opencv-python-headless
+pillow
+librosa
+soundfile
+scipy
+matplotlib
+requests
